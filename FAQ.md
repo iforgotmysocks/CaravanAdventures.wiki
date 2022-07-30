@@ -15,6 +15,8 @@ Check the <a href="https://github.com/iforgotmysocks/CaravanAdventures/wiki/Stor
 Yes, but keep in mind that removing/disabling the storyline on an ongoing save is currently experimental. Other mod categories can freely be enabled and disabled and only require a restart to take effect. To remove the mod, backup your saves, enable the mod's debug settings and select "Remove mod (Exp.)". Now save the game and remove the mod. However simply pushing the button and not removing the mod physically is still the best option.  
 ### Another mod removed or changed the story faction settlement before i reached the whispers quest, what can i do?  
 You can enable the mod's debug mode in modsettings on the top left and reset the storyline, which will respawn another settlement. Don't forget the disable the mod's debug mode afterwards, otherwise events happen way faster and closer. Issue will be addressed in a future update.  
+### After installing Vanilla Psycasts Expanded, my gifted pawn lost all his ancient abilities!
+Select a pawn without the gift, right click the anima tree, talk to it and transfer the ancient gift to another pawn - and the previously unlocked ancient psycasts with it. Afterwards just transfer them back.
 
 # Recommendations
 
