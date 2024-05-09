@@ -70,7 +70,7 @@ Some parts of the story aren't all that easy, depending on your play style. You 
     <summary>Ancient gift</summary>
 
 The Ancient Gift, a power to access long forgotten potential which enables the gifted to cast ancient spells. Slow psyfocus recovery even without meditation is spoken about in stories as well.  
-The ancient gift can be passed on to another pawn by talking to the anima tree.
+The ancient gift can be passed on to another pawn by talking to the anima tree with the pawn that should receive it instead.
 </details>
 
 <details>
