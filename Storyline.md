@@ -29,6 +29,7 @@ Some parts of the story aren't all that easy, depending on your play style. You 
 * Getting the towns folk out is enough, no need to die protecting the village if you can't win.
 * However protecting it may leave you with a close by allied settlement you can trade with.
 * It's not supposed to be a balanced raid, it's part of the story.
+* If you're unhappy with the general number of pawns, you can choose the performance story mode in CA's story mod settings.
 </details>
 <details>
     <summary>The whispers</summary>
@@ -47,6 +48,7 @@ Some parts of the story aren't all that easy, depending on your play style. You 
 * Mech patrols will check up on those shrines regularly, so make sure you're not around when they arrive. They will leave again after a few hours if they can't find any hostiles.
 * However you can still abandon the map if you want to and give up on your clue. Which gives you a chance to fight a different boss the next time around.
 * If you struggle too much or shrines are too easy, don't forget about the mod settings allowing you to adjust the multipliers for the help you initially get and how strong the enemy should be.
+* If too many pawns are used for your liking switch to the performance mode in the mod's story mod settings, it will reduce the number significantly.
 </details>
 <details>
     <summary>The Apocalypse</summary>
